@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Rakesh</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="portstyle.css">
+<script src="portfolio.js" defer></script>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+  
+<!-- NAV -->
+<nav>
+  <div class="nav-logo"><span>Rakesh </span>portfolio</div>
+  <ul class="nav-links">
+    <li><a href="#home" data-key="1" id="nav-home"><span class="kbd">1</span> home</a></li>
+    <li><a href="#about" data-key="2" id="nav-about"><span class="kbd">2</span> about</a></li>
+    <li><a href="#projects" data-key="3" id="nav-projects"><span class="kbd">3</span> projects</a></li>
+    <li><a href="#skills" data-key="4" id="nav-skills"><span class="kbd">4</span> skills</a></li>
+    <li><a href="#contact" data-key="5" id="nav-contact"><span class="kbd">5</span> contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-orb orb1"></div>
+  <div class="hero-orb orb2"></div>
+  <img src="1CD24CS208.jpg"  alt="profile" width="150" height="150">
+  <div class="hero-tag">cs student & developer</div>
+  <h1 class="hero-name">
+    Rakesh<br>
+    <span class="line2">Kr. Shah.</span>
+  </h1>
+  <p class="hero-desc" id="typed-text"></p>
+  <div class="hero-btns">
+    <a href="#projects" class="btn btn-primary">⬡ view projects</a>
+    <a href="#contact" class="btn btn-ghost">→ say hello</a>
+  </div>
+
+  <div class="hero-terminal">
+    <div class="terminal-bar">
+      <div class="tb tb1"></div>
+      <div class="tb tb2"></div>
+      <div class="tb tb3"></div>
+      <span class="terminal-title">rakesh ~ portfolio</span>
+    </div>
+    <div class="terminal-body">
+      <div><span class="t-prompt">→ </span><span class="t-cmd">whoami</span></div>
+      <div class="t-out">CS Student @ CIT | Developer</div>
+      <div style="margin-top:8px"><span class="t-prompt">→ </span><span class="t-cmd">cat skills.json</span></div>
+      <div class="t-out">{</div>
+      <div class="t-out">&nbsp;&nbsp;<span class="t-key">"langs"</span>: [<span class="t-green">"Python"</span>, <span class="t-green">"C++"</span>, <span class="t-green">"JS"</span>],</div>
+      <div class="t-out">&nbsp;&nbsp;<span class="t-key">"gpa"</span>: <span class="t-num">3.9</span>,</div>
+      <div class="t-out">&nbsp;&nbsp;<span class="t-key">"projects"</span>: <span class="t-num">12</span>,</div>
+      <div class="t-out">&nbsp;&nbsp;<span class="t-key">"coffee"</span>: <span class="t-green">"∞"</span></div>
+      <div class="t-out">}</div>
+      <div style="margin-top:8px"><span class="t-prompt">→ </span><span class="t-cmd">git log --oneline</span></div>
+      <div class="t-comment">a3f9b2c feat: built ML pipeline</div>
+      <div class="t-comment">8c1e4d7 fix: squashed 42 bugs</div>
+      <div class="t-comment">2f8a1b0 docs: added README</div>
+      <div style="margin-top:8px"><span class="t-prompt">→ </span><span class="t-cmd">_<span style="animation: blink 1s infinite; display: inline-block; width:8px; height: 13px; background: #7c6af7; vertical-align: middle;"></span></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div>
+    <div class="section-tag reveal">about me</div>
+    <h2 class="section-title reveal reveal-delay-1">Turning coffee<br>into code. ☕</h2>
+    <p class="about-text reveal reveal-delay-2">
+      Hey! I'm a 2nd-year CS student passionate about building things that matter. From low-level systems programming to high-level ML pipelines — I love the full stack of computer science.
+    </p>
+    <p class="about-text reveal reveal-delay-2">
+      Currently exploring distributed systems, LLMs, and competitive programming. When I'm not debugging at 2am, I'm contributing to open source or building side projects just for fun.
+    </p>
+    <div class="stats-grid reveal reveal-delay-3">
+      <div class="stat-card">
+        <div class="stat-num">*</div>
+        <div class="stat-label">// projects shipped</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">*</div>
+        <div class="stat-label">// current GPA</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">*</div>
+        <div class="stat-label">// LC problems solved</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">∞</div>
+        <div class="stat-label">// cups of coffee</div>
+      </div>
+    </div>
+  </div>
+  <div class="about-visual reveal">
+    <div style="position:relative; display:inline-block; margin: 0 auto; display: flex; justify-content: center; margin-bottom: 2rem;">
+      <div class="about-avatar">
+          👨‍💻 
+        <div class="avatar-ring"></div>
+      </div>
+    </div>
+    <div class="skills-chips">
+      <span class="chip lang">Python</span>
+      <span class="chip lang">C++</span>
+      <span class="chip lang">JavaScript</span>
+      <span class="chip lang">Rust</span>
+      <span class="chip lang">Java</span>
+      <span class="chip tool">Git</span>
+      <span class="chip tool">Docker</span>
+      <span class="chip tool">Linux</span>
+      <span class="chip tool">AWS</span>
+      <span class="chip framework">React</span>
+      <span class="chip framework">Node.js</span>
+      <span class="chip framework">PyTorch</span>
+      <span class="chip framework">FastAPI</span>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="projects-header reveal">
+    <div class="section-tag" style="justify-content: center;">featured work</div>
+    <h2 class="section-title">Projects I've built</h2>
+  </div>
+  <div class="projects-grid">
+    <div class="project-card reveal">
+      <div class="project-icon">🧠</div>
+      <div class="project-name">NeuralNote</div>
+      <div class="project-desc">An AI-powered note-taking app that uses transformer models to auto-summarize, link concepts, and surface forgotten notes using semantic search.</div>
+      <div class="project-tags">
+        <span class="chip lang">Python</span>
+        <span class="chip lang">PyTorch</span>
+        <span class="chip lang">FastAPI</span>
+        <span class="chip lang">React</span>
+      </div>
+      <div class="project-links">
+        <a href="#" class="project-link">⬡ demo</a>
+        <a href="#" class="project-link">⌥ github</a>
+      </div>
+    </div>
+    <div class="project-card reveal reveal-delay-1">
+      <div class="project-icon">⚡</div>
+      <div class="project-name">ZapDB</div>
+      <div class="project-desc">A lightweight key-value store written in C++ from scratch. Implements B-trees, WAL logging, and MVCC for ACID transactions. Benchmarked at 120k ops/sec.</div>
+      <div class="project-tags">
+        <span class="chip lang">C++</span>
+        <span class="chip lang">Systems</span>
+        <span class="chip lang">Databases</span>
+      </div>
+      <div class="project-links">
+        <a href="#" class="project-link">⬡ paper</a>
+        <a href="#" class="project-link">⌥ github</a>
+      </div>
+    </div>
+    <div class="project-card reveal reveal-delay-2">
+      <div class="project-icon">🌐</div>
+      <div class="project-name">MeshRoute</div>
+      <div class="project-desc">A distributed mesh networking simulator that models BGP routing, network partitions, and Byzantine fault tolerance using Go goroutines.</div>
+      <div class="project-tags">
+        <span class="chip lang">Go</span>
+        <span class="chip lang">Distributed</span>
+        <span class="chip lang">Networking</span>
+      </div>
+      <div class="project-links">
+        <a href="#" class="project-link">⬡ demo</a>
+        <a href="#" class="project-link">⌥ github</a>
+      </div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-icon">🔐</div>
+      <div class="project-name">CryptoPulse</div>
+      <div class="project-desc">An end-to-end encrypted P2P messaging app using Noise Protocol Framework. Features perfect forward secrecy and zero-knowledge authentication.</div>
+      <div class="project-tags">
+        <span class="chip lang">Rust</span>
+        <span class="chip lang">Cryptography</span>
+        <span class="chip lang">P2P</span>
+      </div>
+      <div class="project-links">
+        <a href="#" class="project-link">⬡ writeup</a>
+        <a href="#" class="project-link">⌥ github</a>
+      </div>
+    </div>
+   
+    
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="skills-header reveal">
+    <div class="section-tag" style="justify-content: center;">expertise</div>
+    <h2 class="section-title">Technical skills</h2>
+  </div>
+  <div class="skills-categories">
+    <div class="skill-category reveal">
+      <div class="cat-title">Languages</div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>Python</span><span>92%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="92"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>C++</span><span>85%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>JavaScript</span><span>88%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>Rust</span><span>60%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="60"></div></div>
+      </div>
+    </div>
+    <div class="skill-category reveal reveal-delay-1">
+      <div class="cat-title">ML / AI</div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>PyTorch</span><span>80%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>Transformers</span><span>75%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>Scikit-learn</span><span>85%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>MLflow</span><span>65%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="65"></div></div>
+      </div>
+    </div>
+    <div class="skill-category reveal reveal-delay-2">
+      <div class="cat-title">Systems & DevOps</div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>Linux/Unix</span><span>90%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>Docker</span><span>80%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>AWS</span><span>70%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="70"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>Git</span><span>95%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="95"></div></div>
+      </div>
+    </div>
+    <div class="skill-category reveal reveal-delay-3">
+      <div class="cat-title">Web & Frameworks</div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>React</span><span>85%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>Node.js</span><span>78%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="78"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>FastAPI</span><span>82%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="82"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>PostgreSQL</span><span>75%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-orb"></div>
+  <div class="contact-inner">
+    <div class="section-tag reveal" style="justify-content:center">get in touch</div>
+    <h2 class="section-title reveal">Let's build something<br>together</h2>
+    <p class="about-text reveal" style="max-width:500px; margin: 1rem auto;">Open for internships, research collaborations, and interesting side projects. My inbox is always open!</p>
+    <a href="mailto:arjun@cs.mit.edu" class="contact-email reveal">rakeshshah20050@gmail.com</a>
+    <div class="socials reveal">
+      <a href="#" class="social-btn">⬡ GitHub</a>
+      <a href="#" class="social-btn">⬡ LinkedIn</a>
+      <a href="#" class="social-btn">⬡ Twitter</a>
+      <a href="#" class="social-btn">⬡ Resume</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>&copy;Copyright 2026 .</span>
+  <span style="color: var(--accent);">rakesh kumar shah</span>
+</footer>
+
+<!-- Keyboard hint -->
+<div class="kbd-hint" id="kbdHint">
+  <div>⌨ keyboard shortcuts</div>
+  <div><kbd>1</kbd> home &nbsp; <kbd>2</kbd> about &nbsp; <kbd>3</kbd> projects</div>
+  <div><kbd>4</kbd> skills &nbsp; <kbd>5</kbd> contact &nbsp; <kbd>ESC</kbd> top</div>
+</div>
+
+</body>
+</html>
